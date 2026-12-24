@@ -857,7 +857,8 @@ src="https://www.facebook.com/tr?id=1358640082651240&ev=PageView&noscript=1"
       <b>Giá gốc</b> là giá niêm yết để anh/chị so sánh — giá hiển thị trên mỗi gói (không gạch ngang) là giá ưu đãi anh/chị thực trả.<br><br>
       <b>Điều kiện áp dụng</b><br>
       — Áp dụng cho cô dâu đặt lịch thử váy <b>lần đầu</b> và <b>cọc ngay tại shop</b>.<br>
-      — Được hỗ trợ đổi mẫu váy 1 lần trong năm 2026 nếu có nhu cầu.
+      — Được hỗ trợ đổi mẫu váy 1 lần trong năm 2026 nếu có nhu cầu.<br>
+      — <b>Tiền cọc đã chuyển không hoàn lại trong mọi trường hợp.</b>
     </div>
     <a class="zalo" href="https://zalo.me/0359950588" target="_blank" rel="noopener" style="margin-top:16px">Nhắn Zalo hỏi thêm</a>
   </div>
@@ -1234,7 +1235,7 @@ src="https://www.facebook.com/tr?id=1358640082651240&ev=PageView&noscript=1"
       if(TAI_KHOAN.bank&&TAI_KHOAN.so){
         var nd=encodeURIComponent("DLA "+ten.replace(/\s+/g," "));
         var url="https://img.vietqr.io/image/"+TAI_KHOAN.bank+"-"+TAI_KHOAN.so+"-compact2.png?amount="+Math.round(tien)+"&addInfo="+nd+"&accountName="+encodeURIComponent(TAI_KHOAN.ten);
-        than.innerHTML='<img alt="QR chuyển khoản" src="'+url+'"><div class="tk"><b>'+TAI_KHOAN.ten+'</b><br>'+TAI_KHOAN.bank+' · '+TAI_KHOAN.so+'<br>Nội dung: DLA '+ten+'</div><div class="ghi">'+(TAI_KHOAN.coc?'Số tiền trên là cọc giữ chỗ; phần còn lại thanh toán theo hợp đồng.':'Quét mã để chuyển khoản đúng số tiền và nội dung.')+' Sau khi chuyển, nhắn Zalo để Dolinhanh xác nhận lịch.</div><a class="zalo" href="https://zalo.me/0359950588" target="_blank" rel="noopener">Nhắn Zalo xác nhận</a>';
+        than.innerHTML='<img alt="QR chuyển khoản" src="'+url+'"><div class="tk"><b>'+TAI_KHOAN.ten+'</b><br>'+TAI_KHOAN.bank+' · '+TAI_KHOAN.so+'<br>Nội dung: DLA '+ten+'</div><div class="ghi">'+(TAI_KHOAN.coc?'Số tiền trên là cọc giữ chỗ; phần còn lại thanh toán theo hợp đồng. Tiền cọc đã chuyển không hoàn lại trong mọi trường hợp.':'Quét mã để chuyển khoản đúng số tiền và nội dung.')+' Sau khi chuyển, nhắn Zalo để Dolinhanh xác nhận lịch.</div><a class="zalo" href="https://zalo.me/0359950588" target="_blank" rel="noopener">Nhắn Zalo xác nhận</a>';
       }else{
         than.innerHTML='<div class="chua">Mã QR đang được cập nhật.<br>Chị vui lòng nhắn Zalo để Dolinhanh gửi thông tin giữ chỗ.</div><a class="zalo" href="https://zalo.me/0359950588" target="_blank" rel="noopener">Nhắn Zalo 035 995 0588</a>';
       }
